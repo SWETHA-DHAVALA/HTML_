@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Authentication</title>
+</head>
+<body>
+
+<h2>Login Form</h2>
+
+<form onsubmit="return validateLogin()">
+    Username: <input type="text" id="username"><br><br>
+    Password: <input type="password" id="password"><br><br>
+    <input type="submit" value="Login">
+</form>
+
+<p id="message"></p>
+
+<script>
+    function validateLogin() {
+        // Predefined username and password
+        var user = "admin";
+        var pass = "1234";
+
+        // Getting user input
+        var username = document.getElementById("username").value;
+        var password = document.getElementById("password").value;
+
+        // Checking credentials
+        if (username === user && password === pass) {
+            document.getElementById("message").innerHTML = "Login Successful!";
+        } else {
+            document.getElementById("message").innerHTML = "Invalid Username or Password!";
+        }
+
+        return false; // Prevent form submission
+    }
+</script>
+
+</body>
+</html>

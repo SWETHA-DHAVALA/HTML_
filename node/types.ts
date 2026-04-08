@@ -1,0 +1,16 @@
+let studentName: string = "Dhavala Swetha";
+let age: number = 20;
+let isfaculty: boolean = false;
+let valueAny: any = "hello";
+valueAny = 1000;
+let valueUnknown: unknown = "TypeScripty";
+valueUnknown = 100;
+let notUsed: void = undefined;
+let nothing: null = null;
+console.log("Name:",studentName);
+console.log("Age:",age);
+console.log("Is Faculty:",isfaculty);
+console.log("Value Any:",valueAny);
+console.log("Value Unknown:",valueUnknown);
+console.log("Not Used:",notUsed);
+console.log("Nothing:",nothing);

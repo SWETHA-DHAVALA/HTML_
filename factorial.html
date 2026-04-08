@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Factorial </title>
+    </head>
+    <body>
+        <label>Enter a number to find factorial</label>
+        <input type="number" id="num">
+        <button onclick="calculate()">Calculate</button>
+        <p id = "result"></p>
+        <script>
+            function findfactorial(n){
+                let n = getElementbyId("num").value;
+                let fact = 1;
+                for(let i = 1 ; i <= n ; i++)
+            {
+                fact = fact*i;
+            }
+            document.write("Factorial of "+ n + " is " + fact);
+            }
+            function fibanooci(n){
+                let n = getElementbyId("num").value;
+                let a = 0, b = 1, nextTerm;
+                document.write("Fibonacci Series: <br>");
+                for (let i = 1; i <= n; i++) {
+                    document.write(a + "<br>");
+                    nextTerm = a + b;
+                    a = b;
+                    b = nextTerm;
+                }
+            }
+            function calculate(){
+                let n = document.getElementById("num").value;
+                n = Number(n);
+                let factresult = findfactorial(n);
+                let fibanocciresult = fibanooci(n);
+                document.getElementById("result").innerHTML = "Factorial: " + factresult + "<br>Fibonacci: " + fibanocciresult;
+            }
+        </script>
+    </body>
+</html>

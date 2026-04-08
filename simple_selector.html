@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Simple Selector Example</title>
+        <style>
+            /*for universal we use * symol*/
+            *{
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+            #root{
+                color: blue;
+                border: 2px solid;
+                height: 50px;
+                background-color: lightgray;
+            }
+            .rootA{
+                color: green;
+                border: 2px dashed;
+                background-color: lightyellow;
+            }
+            h1{
+                color: red;
+                text-shadow: 2px 2px 5px gray;
+            }
+            h2,h3{
+                color: orange;
+            }
+            h4,h5{
+                color: purple;
+                font-style: italic;
+            }
+
+        </style>
+    </head>
+    <body>
+        <h1>Simple Selector Example</h1>
+        <h2>Simple Selector Example</h2>
+        <h3>Welcome to Simple Selector Example</h3>
+        <h4>We all are one family.</h4>
+        <h5>We all are one group.</h5>
+        <div id="root">
+            <p>
+                This is a simple selector example.
+            </p>
+        </div>
+        <div class="rootA">
+            <p>
+                This is another simple selector example.
+            </p>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Largest number</title>
+    </head>
+    <body>
+        <script>
+            let a = Number(window.prompt("Enter first number:"));
+            let b = Number(window.prompt("Enter second number:"));  
+            let c = Number(window.prompt("Enter third number:"));
+            if(a>b && a > c)
+        {
+            document.write("Larger number: "+a+"<br>");
+            alert("Larger element: "+ a );
+        }
+        else if(b > c && b > a)
+        {
+          document.write("Larger number: "+b+"<br>");
+            alert("Larger element: "+ b );
+        }
+        else if(c > a && c > b)
+        {
+          document.write("Larger number: "+c+"<br>");
+            alert("Larger element: "+ c );
+        }
+        else{
+            document.write("EQUAL NUMBERS");
+            alert("EQUAL NUMBERS");
+        }
+        </script>
+    </body>
+</html>

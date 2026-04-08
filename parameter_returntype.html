@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function Parameters and Return Types</title>
+</head>
+<body>
+
+<h2>Function Demo</h2>
+
+<script>
+    // 1. Function with parameters and return type
+    function add(a, b) {
+        return a + b;
+    }
+
+    // 2. Function with parameters and no return type
+    function display(num) {
+        document.write("The number is: " + num + "<br>");
+    }
+
+    // 3. Function with no parameters but return type
+    function getNumber() {
+        return 10;
+    }
+
+    // 4. Function with no parameters and no return type
+    function greet() {
+        document.write("Hello! Welcome to JavaScript Functions.<br>");
+    }
+
+    // Calling functions
+    let result = add(5, 3);
+    document.write("Sum = " + result + "<br>");
+
+    display(result);
+
+    let num = getNumber();
+    document.write("Number from function: " + num + "<br>");
+
+    greet();
+</script>
+
+</body>
+</html>

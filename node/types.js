@@ -1,0 +1,16 @@
+var studentName = "Dhavala Swetha";
+var age = 20;
+var isfaculty = false;
+var valueAny = "hello";
+valueAny = 1000;
+var valueUnknown = "TypeScripty";
+valueUnknown = 100;
+var notUsed = undefined;
+var nothing = null;
+console.log("Name:", studentName);
+console.log("Age:", age);
+console.log("Is Faculty:", isfaculty);
+console.log("Value Any:", valueAny);
+console.log("Value Unknown:", valueUnknown);
+console.log("Not Used:", notUsed);
+console.log("Nothing:", nothing);
